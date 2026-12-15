@@ -119,6 +119,11 @@ Shared VPN IPs sometimes receive a Cloudflare JS Managed Challenge. Because brow
    ```bash
    python scraper.py --force-ipv4 --cookie "PASTE_COOKIE_HERE" --user-agent "PASTE_USER_AGENT_HERE"
    ```
+   IF it didn't work use:
+   ```bash
+   python scraper.py --force-ipv4 
+   --cf-clearance  "PASTE_COOKIE_VALUE_HERE" --user-agent "PASTE_USER_AGENT_HERE"
+   ```
    *(Or set `CF_COOKIE` and `CF_USER_AGENT` in `.env`.)*
 
 ### Useful CLI Options
